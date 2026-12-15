@@ -1,0 +1,37 @@
+name: update
+on:
+  workflow_dispatch:
+    inputs:
+      fixtures:
+        description: renew arab.json too
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 3,9,15,21 * * *"   # channel numbers, every 6 hours
+    - cron: "43 2 * * 1"           # Arab league fixtures, weekly
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Arab league fixtures
+        if: github.event.schedule == '43 2 * * 1' || inputs.fixtures
+        continue-on-error: true
+        run: node update-arab.mjs .
+      - name: Channel numbers
+        run: node update-tv.mjs
+      - name: Save
+        run: |
+          date -u +%FT%TZ > last-run.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tv.json arab.json last-run.txt
+          git commit -m "update data"
+          git push
