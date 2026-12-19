@@ -1,8 +1,17 @@
 {
+ "401874813": {
+  "ch": "Starz Play App"
+ },
+ "401874973": {
+  "ch": "Starz Play App"
+ },
  "401874996": {
   "ch": "Starz Play App"
  },
  "401875016": {
+  "ch": "Starz Play App"
+ },
+ "401875044": {
   "ch": "Starz Play App"
  },
  "401878738": {
@@ -65,59 +74,14 @@
  "401882766": {
   "ch": "beIN Sports 5"
  },
+ "401884698": {
+  "ch": "شاهد رياضة / MBC Action"
+ },
  "401900846": {
   "ch": "ثمانية 1"
  },
  "401900849": {
   "ch": "ثمانية 2"
- },
- "401915613": {
-  "ch": "beIN Sports Xtra 1"
- },
- "401915614": {
-  "ch": "beIN Sports 6"
- },
- "401915615": {
-  "ch": "beIN Sports Xtra 3"
- },
- "401915616": {
-  "ch": "beIN Sports 3"
- },
- "401915617": {
-  "ch": "beIN Sports Xtra 2"
- },
- "401915618": {
-  "ch": "beIN Sports 7"
- },
- "401915619": {
-  "ch": "beIN Sports Xtra 6"
- },
- "401915620": {
-  "ch": "beIN Sports 8"
- },
- "401915622": {
-  "ch": "beIN Sports 1"
- },
- "401915623": {
-  "ch": "beIN Sports Xtra 4"
- },
- "401915624": {
-  "ch": "beIN Sports Xtra 8"
- },
- "401915625": {
-  "ch": "beIN Sports Xtra 7"
- },
- "401915626": {
-  "ch": "beIN Sports 5"
- },
- "401915627": {
-  "ch": "beIN Sports 2"
- },
- "401915730": {
-  "ch": "beIN Sports Xtra 5"
- },
- "401915731": {
-  "ch": "beIN Sports 4"
  },
  "401932097": {
   "ch": "beIN Sports Xtra 3"
@@ -166,8 +130,5 @@
  },
  "401932155": {
   "ch": "beIN Sports Xtra 6"
- },
- "401932186": {
-  "ch": "beIN Sports 9"
  }
 }
