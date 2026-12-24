@@ -11,7 +11,16 @@
  "401878734": {
   "ch": "beIN Sports 2"
  },
+ "401878735": {
+  "ch": "beIN Sports 1"
+ },
+ "401878736": {
+  "ch": "beIN Sports 1"
+ },
  "401878737": {
+  "ch": "beIN Sports 1"
+ },
+ "401879195": {
   "ch": "beIN Sports 1"
  },
  "401879196": {
@@ -19,6 +28,9 @@
  },
  "401879197": {
   "ch": "beIN Sports 3"
+ },
+ "401912622": {
+  "ch": "beIN Sports 2"
  },
  "db2561184": {
   "ch": "ON Sport PLUS"
@@ -28,5 +40,14 @@
  },
  "db2561186": {
   "ch": "ON Sport Max"
+ },
+ "db2561187": {
+  "ch": "ON Sport PLUS"
+ },
+ "db2561188": {
+  "ch": "ON Sport Max"
+ },
+ "db2561189": {
+  "ch": "ON Sport"
  }
 }
