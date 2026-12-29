@@ -2,12 +2,6 @@
  "401878730": {
   "ch": "beIN Sports 7"
  },
- "401878735": {
-  "ch": "beIN Sports 1"
- },
- "401878736": {
-  "ch": "beIN Sports 1"
- },
  "401879186": {
   "ch": "beIN Sports 2"
  },
@@ -35,12 +29,6 @@
  "401879194": {
   "ch": "beIN Sports 2"
  },
- "401879195": {
-  "ch": "beIN Sports 1"
- },
- "401912622": {
-  "ch": "beIN Sports 2"
- },
  "db2561193": {
   "ch": "ON Sport"
  },
@@ -57,12 +45,15 @@
   "ch": "ON Sport"
  },
  "db2561192": {
-  "ch": "ON Sport Max"
+  "ch": "ON Sport"
  },
  "db2561194": {
   "ch": "ON Sport Max"
  },
  "db2611406": {
   "ch": "أبوظبي الرياضية - HD1"
+ },
+ "db2561198": {
+  "ch": "ON Sport Max"
  }
 }
